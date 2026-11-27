@@ -1,0 +1,32 @@
+{
+  "mistral_le_chat": {
+    "name": "Reaper Corporate Registry",
+    "description": "Connectez Reaper (acte.harlington.eu) pour certifier un extrait KYB/RBE (SIREN, RNE, BODACC), simuler gratuitement la recevabilité formelle d'un acte de société, orchestrer une saga de dépôt greffe/INPI, sceller une résolution sociale eIDAS/RFC 3161 et préparer un contreseing d'avocat.",
+    "mcp_endpoint": "https://acte.harlington.eu/api/mcp",
+    "transport": "streamable-http",
+    "auth_type": "oauth2_or_bearer",
+    "oauth_metadata": "https://acte.harlington.eu/.well-known/oauth-authorization-server",
+    "signup_url": "https://acte.harlington.eu/inscription"
+  },
+  "perplexity_connector": {
+    "name": "Reaper Corporate Registry",
+    "server_url": "https://acte.harlington.eu/api/mcp",
+    "discovery_url": "https://acte.harlington.eu/.well-known/mcp-connector.json",
+    "mcp_manifest_url": "https://acte.harlington.eu/.well-known/mcp.json",
+    "openapi_url": "https://acte.harlington.eu/openapi.json"
+  },
+  "cursor_deeplink": {
+    "mcpServers": {
+      "reaper": {
+        "url": "https://acte.harlington.eu/api/mcp"
+      }
+    }
+  },
+  "glama": {
+    "$schema": "https://glama.ai/mcp/schemas/connector.json",
+    "name": "Reaper Corporate Registry",
+    "url": "https://acte.harlington.eu/api/mcp",
+    "homepage": "https://acte.harlington.eu",
+    "author": "Antica Labs"
+  }
+}

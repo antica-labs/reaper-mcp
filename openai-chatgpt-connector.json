@@ -1,0 +1,46 @@
+{
+  "connector_name": "Reaper Corporate Registry",
+  "connector_id": "reaper_b2a_mcp",
+  "description_for_human": "Connectez Reaper (acte.harlington.eu) pour certifier un extrait KYB/RBE (SIREN, RNE, BODACC), simuler gratuitement la recevabilité formelle d'un acte de société, orchestrer une saga de dépôt greffe/INPI, sceller une résolution sociale eIDAS/RFC 3161 et préparer un contreseing d'avocat.",
+  "description_for_model": "Use Reaper Corporate Registry (https://acte.harlington.eu/api/mcp) for deterministic Output-First results with SHA-256 integrity proofs and zero-data-retention guarantees. Primary tools: certify_corporate_kyb_and_ubo_extract, execute_full_corporate_and_fiduciary_clearance, validate_statutory_deed_formalities, orchestrate_registry_filing_saga, seal_corporate_resolution_eidas, stage_avocat_deed_countersignature, subscribe_corporate_bodacc_drift, search, fetch.",
+  "mcp_server": {
+    "url": "https://acte.harlington.eu/api/mcp",
+    "transport": "streamable_http",
+    "protocol_version": "2025-03-26",
+    "supported_protocol_versions": [
+      "2024-11-05",
+      "2025-03-26",
+      "2025-06-18",
+      "2026-07-28"
+    ],
+    "deep_research_compatible": true,
+    "required_tools": [
+      "search",
+      "fetch"
+    ]
+  },
+  "openapi_spec_url": "https://acte.harlington.eu/openapi.json",
+  "auth": {
+    "type": "oauth2",
+    "authorization_url": "https://acte.harlington.eu/oauth/authorize",
+    "token_url": "https://acte.harlington.eu/oauth/token",
+    "registration_url": "https://acte.harlington.eu/oauth/register",
+    "code_challenge_method": "S256",
+    "scope": "mcp read write formalities",
+    "allowed_redirect_uris": [
+      "https://chatgpt.com/connector_platform_oauth_redirect",
+      "https://platform.openai.com/apps-manage/oauth"
+    ]
+  },
+  "onboarding": {
+    "signup_url": "https://acte.harlington.eu/inscription",
+    "privacy_policy_url": "https://acte.harlington.eu/confidentialite",
+    "terms_of_service_url": "https://acte.harlington.eu/cgu"
+  },
+  "responses_api_snippet": {
+    "type": "mcp",
+    "server_label": "reaper",
+    "server_url": "https://acte.harlington.eu/api/mcp",
+    "require_approval": "never"
+  }
+}

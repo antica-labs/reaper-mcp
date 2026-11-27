@@ -1,0 +1,20 @@
+{
+  "name": "antica-labs-reaper",
+  "interface": {
+    "displayName": "Antica Labs — Reaper Corporate Registry"
+  },
+  "plugins": [
+    {
+      "name": "reaper-corporate-registry",
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "eu.harlington.acte/reaper",
+  "title": "Reaper — Corporate Registry, KYB/UBO & Statutory Formalities",
+  "description": "Deterministic KYB/UBO extracts, statutory deed preflight, INPI/RNE filing sagas & eIDAS seals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://acte.harlington.eu",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/antica-labs/reaper-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/antica-labs/reaper-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://acte.harlington.eu/api/mcp"
+    }
+  ]
+}

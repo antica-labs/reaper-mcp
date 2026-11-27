@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "reaper": {
+      "url": "https://acte.harlington.eu/api/mcp",
+      "oauth": {
+        "clientId": "antigravity-marketplace-client"
+      }
+    }
+  }
+}

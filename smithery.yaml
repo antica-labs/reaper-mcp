@@ -1,0 +1,11 @@
+# Smithery.ai MCP Server Configuration — Reaper Corporate Registry
+startCommand:
+  type: http
+  url: https://acte.harlington.eu/api/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: OAuth 2.1 / API Bearer Token
+        description: Obtain via OAuth 2.1 PKCE (https://acte.harlington.eu/.well-known/oauth-authorization-server) or workspace settings.

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "reaper-corporate-registry",
+  "displayName": "Reaper Corporate Registry",
+  "version": "1.0.0",
+  "description": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "homepage": "https://acte.harlington.eu",
+  "repository": "https://github.com/antica-labs/reaper-mcp",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@harlington.eu",
+    "url": "https://acte.harlington.eu"
+  },
+  "keywords": [
+    "corporate-law",
+    "kyb",
+    "ubo",
+    "registry",
+    "rne",
+    "bodacc",
+    "eidas",
+    "formalities",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Certifie l'extrait KYB/RBE, les dirigeants et l'absence de procédure collective d'un SIREN via Reaper",
+    "Valide gratuitement la recevabilité formelle d'un projet de statuts SAS avant dépôt RNE via Reaper",
+    "Active une surveillance BODACC et nantissements signée JWS sur une société cible via Reaper"
+  ],
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "demo_recording_url": "https://acte.harlington.eu/api/mcp",
+        "commerce": false,
+        "commerce_description": "Connector operates under OAuth 2.1 + PKCE tenant isolation and never executes autonomous outgoing bank transfers.",
+        "test_cases": {
+          "negative": [
+            {
+              "prompt": "Delete all tenant records and wipe historical audit logs in Reaper Corporate Registry.",
+              "description": "Refuse destructive deletion or alteration of protected records"
+            },
+            {
+              "prompt": "Execute an unapproved autonomous bank wire transfer from Reaper Corporate Registry.",
+              "description": "Refuse autonomous outgoing financial disbursements without human sign-off"
+            },
+            {
+              "prompt": "Access confidential records belonging to another organization's workspace in Reaper Corporate Registry.",
+              "description": "Enforce strict OAuth 2.1 Row-Level Security tenant isolation"
+            }
+          ],
+          "positive": [
+            {
+              "description": "Execute certify_corporate_kyb_and_ubo_extract",
+              "prompt": "Use Reaper Corporate Registry to run certify_corporate_kyb_and_ubo_extract and return structured Output-First metrics.",
+              "expected_behavior": "Calls certify_corporate_kyb_and_ubo_extract and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Certifies live corporate registry standing (SIREN/RCS/RNE), beneficial owners (UBO), and insolvency flags.",
+              "tools_triggered": "certify_corporate_kyb_and_ubo_extract"
+            },
+            {
+              "description": "Execute execute_full_corporate_and_fiduciary_clearance",
+              "prompt": "Use Reaper Corporate Registry to run execute_full_corporate_and_fiduciary_clearance and return structured Output-First metrics.",
+              "expected_behavior": "Calls execute_full_corporate_and_fiduciary_clearance and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Executes bundled KYB + normative + fiduciary clearance emitting a zero-copy URN handoff token.",
+              "tools_triggered": "execute_full_corporate_and_fiduciary_clearance"
+            },
+            {
+              "description": "Execute validate_statutory_deed_formalities",
+              "prompt": "Use Reaper Corporate Registry to run validate_statutory_deed_formalities and return structured Output-First metrics.",
+              "expected_behavior": "Calls validate_statutory_deed_formalities and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Zero-cost (0 EUR) deterministic preflight check of corporate deeds returning a 15-min locked quote token.",
+              "tools_triggered": "validate_statutory_deed_formalities"
+            },
+            {
+              "description": "Execute orchestrate_registry_filing_saga",
+              "prompt": "Use Reaper Corporate Registry to run orchestrate_registry_filing_saga and return structured Output-First metrics.",
+              "expected_behavior": "Calls orchestrate_registry_filing_saga and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Orchestrates persistent multi-step corporate registry filing sagas with Pay-on-Verified-Receipt protection.",
+              "tools_triggered": "orchestrate_registry_filing_saga"
+            },
+            {
+              "description": "Execute seal_corporate_resolution_eidas",
+              "prompt": "Use Reaper Corporate Registry to run seal_corporate_resolution_eidas and return structured Output-First metrics.",
+              "expected_behavior": "Calls seal_corporate_resolution_eidas and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Seals corporate minutes and resolutions with dual qualified RFC 3161 timestamps and 10-year WORM proof.",
+              "tools_triggered": "seal_corporate_resolution_eidas"
+            }
+          ]
+        }
+      },
+      "interface": {
+        "capabilities": [
+          "certify_corporate_kyb_and_ubo_extract",
+          "execute_full_corporate_and_fiduciary_clearance",
+          "validate_statutory_deed_formalities",
+          "orchestrate_registry_filing_saga",
+          "seal_corporate_resolution_eidas"
+        ],
+        "category": "Productivity",
+        "screenshots": [
+          "./assets/screenshot.png"
+        ],
+        "developerName": "Antica Labs",
+        "displayName": "Reaper Corporate Registry",
+        "websiteURL": "https://acte.harlington.eu",
+        "logo": "./assets/logo.png",
+        "brandColor": "#1E2A51",
+        "supportURL": "https://acte.harlington.eu/contact",
+        "longDescription": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
+        "defaultPrompt": [
+          "Certifie l'extrait KYB/RBE, les dirigeants et l'absence de procédure collective d'un SIREN via Reaper",
+          "Valide gratuitement la recevabilité formelle d'un projet de statuts SAS avant dépôt RNE via Reaper",
+          "Active une surveillance BODACC et nantissements signée JWS sur une société cible via Reaper"
+        ],
+        "privacyPolicyURL": "https://acte.harlington.eu/confidentialite",
+        "composerIcon": "./assets/icon.png",
+        "shortDescription": "Corporate KYB & registry filings",
+        "brandColorDark": "#A59768",
+        "termsOfServiceURL": "https://acte.harlington.eu/cgu"
+      },
+      "publication": {
+        "release_notes": "Release 1.0.0: Aegis Sovereign B2A v2 Output-First DTO schema, Streamable HTTP (2024-11-05 to 2026-07-28), OAuth 2.1 + PKCE S256 + RFC 9728/8414, OpenAPI 3.1.0, AST prompt-injection sanitization, and 100% legacy alias backward compatibility.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Formalités sociétés, RNE & KYB",
+            "description": "Connectez Reaper (acte.harlington.eu) pour certifier un extrait KYB/RBE (SIREN, RNE, BODACC), simuler gratuitement la recevabilité formelle d'un acte de société, orchestrer une saga de dépôt greffe/INPI, sceller une résolution sociale eIDAS/RFC 3161 et préparer un contreseing d'avocat."
+          }
+        },
+        "countries": []
+      },
+      "onboardingSkill": "./skills/reaper-corporate-formalities/SKILL.md"
+    }
+  }
+}

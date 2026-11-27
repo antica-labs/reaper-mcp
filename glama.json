@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "antica-labs"
+  ],
+  "name": "Reaper Corporate Registry",
+  "description": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
+  "homepage": "https://acte.harlington.eu",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://acte.harlington.eu/api/mcp"
+  }
+}

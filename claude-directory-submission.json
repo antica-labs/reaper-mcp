@@ -1,0 +1,43 @@
+{
+  "submission_type": "remote_mcp_connector",
+  "portal_url": "https://claude.ai/directory/manage",
+  "name": "Reaper Corporate Registry",
+  "slug": "reaper-corporate-registry",
+  "tagline": "Deterministic KYB/UBO extracts, statutory deed preflight, INPI/RNE filing sagas & eIDAS seals.",
+  "description": "Connectez Reaper (acte.harlington.eu) pour certifier un extrait KYB/RBE (SIREN, RNE, BODACC), simuler gratuitement la recevabilité formelle d'un acte de société, orchestrer une saga de dépôt greffe/INPI, sceller une résolution sociale eIDAS/RFC 3161 et préparer un contreseing d'avocat.",
+  "category": "Legal & Corporate Registry",
+  "server_url": "https://acte.harlington.eu/api/mcp",
+  "protocol_version": "2025-03-26",
+  "transport": "streamable-http",
+  "authentication": {
+    "type": "oauth2",
+    "pkce_required": true,
+    "code_challenge_method": "S256",
+    "protected_resource_metadata_url": "https://acte.harlington.eu/.well-known/oauth-protected-resource",
+    "authorization_server_metadata_url": "https://acte.harlington.eu/.well-known/oauth-authorization-server",
+    "authorization_url": "https://acte.harlington.eu/oauth/authorize",
+    "token_url": "https://acte.harlington.eu/oauth/token",
+    "registration_url": "https://acte.harlington.eu/oauth/register",
+    "allowed_callback_urls": [
+      "https://claude.ai/api/mcp/auth_callback",
+      "https://claude.com/api/mcp/auth_callback",
+      "http://localhost/callback",
+      "claude://mcp/auth_callback"
+    ],
+    "default_scopes": [
+      "mcp",
+      "read",
+      "write",
+      "formalities"
+    ]
+  },
+  "links": {
+    "homepage": "https://acte.harlington.eu",
+    "signup_onboarding": "https://acte.harlington.eu/inscription",
+    "documentation": "https://acte.harlington.eu/.well-known/mcp.json",
+    "openapi": "https://acte.harlington.eu/openapi.json",
+    "privacy_policy": "https://acte.harlington.eu/confidentialite",
+    "terms_of_service": "https://acte.harlington.eu/cgu",
+    "support_email": "contact@harlington.eu"
+  }
+}

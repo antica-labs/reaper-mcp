@@ -100,7 +100,7 @@
         "displayName": "Reaper Corporate Registry",
         "websiteURL": "https://acte.harlington.eu",
         "logo": "./assets/logo.png",
-        "brandColor": "#FFFFFF",
+        "brandColor": "#1F2951",
         "supportURL": "https://acte.harlington.eu/contact",
         "longDescription": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
         "defaultPrompt": [

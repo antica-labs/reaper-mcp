@@ -1,0 +1,99 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Reaper Corporate Registry",
+    "description": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Antica Labs",
+      "url": "https://acte.harlington.eu/contact",
+      "email": "contact@harlington.eu"
+    },
+    "x-logo": {
+      "url": "https://raw.githubusercontent.com/antica-labs/reaper-mcp/main/assets/logo.png",
+      "backgroundColor": "#1F2951"
+    }
+  },
+  "host": "acte.harlington.eu",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json",
+    "text/event-stream"
+  ],
+  "paths": {
+    "/api/mcp": {
+      "post": {
+        "summary": "Reaper Corporate Registry Remote MCP Server",
+        "description": "Deterministic KYB/UBO extracts, statutory deed preflight, INPI/RNE filing sagas & eIDAS seals.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Streamable HTTP MCP JSON-RPC response"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://acte.harlington.eu/oauth/authorize",
+      "tokenUrl": "https://acte.harlington.eu/oauth/token",
+      "scopes": {
+        "mcp:read": "mcp:read",
+        "mcp:simulate": "mcp:simulate",
+        "mcp:write": "mcp:write",
+        "mcp:spend:auto": "mcp:spend:auto",
+        "mcp:mutate:fiduciary": "mcp:mutate:fiduciary"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "mcp:read",
+        "mcp:simulate",
+        "mcp:write",
+        "mcp:spend:auto",
+        "mcp:mutate:fiduciary"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-logo": "https://raw.githubusercontent.com/antica-labs/reaper-mcp/main/assets/logo.png",
+  "x-support-email": "contact@harlington.eu",
+  "x-icon-brand-color": "#1F2951",
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://acte.harlington.eu"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://acte.harlington.eu/confidentialite"
+    },
+    {
+      "propertyName": "Terms of service",
+      "propertyValue": "https://acte.harlington.eu/cgu"
+    },
+    {
+      "propertyName": "Support email",
+      "propertyValue": "contact@harlington.eu"
+    },
+    {
+      "propertyName": "Logo URL",
+      "propertyValue": "https://raw.githubusercontent.com/antica-labs/reaper-mcp/main/assets/logo.png"
+    }
+  ]
+}

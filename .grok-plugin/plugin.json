@@ -1,0 +1,25 @@
+{
+  "name": "reaper-corporate-registry",
+  "version": "1.0.0",
+  "description": "European corporate secretariat and registry connector for Reaper (acte.harlington.eu): certified KYB/UBO extracts, zero-cost statutory deed preflight, INPI/RNE/RCS multi-week filing sagas, eIDAS resolution sealing, and lawyer countersignature staging.",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@harlington.eu",
+    "url": "https://acte.harlington.eu"
+  },
+  "homepage": "https://acte.harlington.eu",
+  "repository": "https://github.com/antica-labs/reaper-mcp",
+  "license": "MIT",
+  "keywords": [
+    "corporate-law",
+    "kyb",
+    "ubo",
+    "registry",
+    "rne",
+    "bodacc",
+    "eidas",
+    "formalities",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}

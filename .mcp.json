@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reaper": {
+      "type": "http",
+      "url": "https://acte.harlington.eu/api/mcp"
+    }
+  }
+}
